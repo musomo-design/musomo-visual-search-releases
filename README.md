@@ -18,17 +18,17 @@ Built for designers, photographers, illustrators, studios, and anyone managing l
 
 ## Download
 
-Choose the installer for your operating system. Replace the placeholder links below with your release URLs before publishing.
+Choose the installer for your operating system (version 2.0.4). [View all release downloads](https://github.com/musomo-design/musomo-visual-search-releases/releases/latest).
 
 <div align="center">
 
-<a href="https://visual.musomo.net/download/Musomo_Visual_Search_0.8.9_aarch64.dmg">
+<a href="https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Apple-Silicon.dmg">
   <img src="assets/Download_MacOs.svg" alt="Download for MacOS Apple Silicon" width="31%" />
 </a>
-<a href="https://visual.musomo.net/download/Musomo_Visual_Search_0.8.9_x64.dmg">
+<a href="https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Intel.dmg">
   <img src="assets/Download_MacOs_intel.svg" alt="Download for MacOS Intel" width="31%" />
 </a>
-<a href="https://visual.musomo.net/download/Musomo_Visual_Search_0.8.9_x64-setup.exe">
+<a href="https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows-Setup.exe">
   <img src="assets/Download_Windows.svg" alt="Download for Windows" width="31%" />
 </a>
 
@@ -38,9 +38,9 @@ Choose the installer for your operating system. Replace the placeholder links be
 
 | Platform | Download |
 |----------|----------|
-| **macOS Apple Silicon** | [Download](https://visual.musomo.net/download/Musomo_Visual_Search_0.8.9_aarch64.dmg) |
-| **macOS Intel** | [Download](https://visual.musomo.net/download/Musomo_Visual_Search_0.8.9_x64.dmg) |
-| **Windows 10 & 11** | [Download](https://visual.musomo.net/download/Musomo_Visual_Search_0.8.9_x64-setup.exe) |
+| **macOS Apple Silicon** | [Download](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Apple-Silicon.dmg) |
+| **macOS Intel** | [Download](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Intel.dmg) |
+| **Windows 10 & 11** | [Download](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows-Setup.exe) |
 
 
 ---
@@ -217,7 +217,7 @@ Built for real-world creative archives on desktop.
 ### Publishing checklist
 
 1. Copy this `README.md` and the `assets/` folder into the root of your public repository.
-2. Replace the three `YOUR_*_LINK` placeholders with real release download URLs.
+2. Update the download links above when publishing a new version.
 3. Confirm screenshots render correctly on GitHub.
 4. Add a `LICENSE` file if you plan to publish source code.
 5. Upload a social preview image (1280×640) — logo + catalog screenshot works well.
