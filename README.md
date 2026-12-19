@@ -1,225 +1,91 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="Musomo Visual Search" width="280" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/visual-search-logo-blue-dark.svg">
+  <img src="assets/visual-search-logo-blue.svg" alt="Musomo Visual Search" width="300">
+</picture>
 
 # Musomo Visual Search
 
-### See your entire creative archive at a glance
+**Find the file you remember, even when you’ve forgotten its name.**
 
-**LOCAL-FIRST · MACOS & WINDOWS · PRIVATE BY DESIGN**
+A local-first visual file browser for macOS and Windows. Browse the folders and drives you already use, spot files by their thumbnails, and search filenames, metadata, or the text inside supported documents.
 
-Musomo Visual Search turns folders on your computer into a visual catalog — images, PDFs, vectors, Office documents, and more — with thumbnails, search, and export. Nothing uploads to the cloud.
-
-Built for designers, photographers, illustrators, studios, and anyone managing large local archives.
+[Download](#download) · [See the app](#see-the-app) · [Product website](https://visual.musomo.net/)
 
 </div>
-
----
 
 ## Download
 
-Choose the installer for your operating system (version 2.0.4). [View all release downloads](https://github.com/musomo-design/musomo-visual-search-releases/releases/latest).
+**Current release: [v2.0.4](https://github.com/musomo-design/musomo-visual-search-releases/releases/tag/v2.0.4)**
 
-<div align="center">
+- **macOS Apple Silicon:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Apple-Silicon.dmg)
+- **macOS Intel:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Intel.dmg)
+- **Windows x64:** [Download EXE](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows-Setup.exe) or [download MSI](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows.msi)
 
-<a href="https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Apple-Silicon.dmg">
-  <img src="assets/Download_MacOs.svg" alt="Download for MacOS Apple Silicon" width="31%" />
-</a>
-<a href="https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Intel.dmg">
-  <img src="assets/Download_MacOs_intel.svg" alt="Download for MacOS Intel" width="31%" />
-</a>
-<a href="https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows-Setup.exe">
-  <img src="assets/Download_Windows.svg" alt="Download for Windows" width="31%" />
-</a>
+The macOS installers are signed and notarized. The Windows installers are not code-signed, so Windows may show a warning.
 
-</div>
+## See the app
 
+### Browse your existing folders visually
 
+Choose a folder or drive and browse creative files and documents as thumbnails. Narrow the grid by file type, then select a file to see its preview and details.
 
-| Platform | Download |
-|----------|----------|
-| **macOS Apple Silicon** | [Download](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Apple-Silicon.dmg) |
-| **macOS Intel** | [Download](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Intel.dmg) |
-| **Windows 10 & 11** | [Download](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows-Setup.exe) |
+<img src="assets/screenshots/01-visual-catalog.png" alt="Thumbnail catalog with the selected file preview and details" width="960">
 
+<details>
+<summary>Welcome screen and file type filters</summary>
 
----
+<p>Choose a folder or drive, or resume your last archive when you’re ready.</p>
+<img src="assets/screenshots/02-welcome.png" alt="Welcome screen with folder selection and first steps" width="960">
 
-## The app
+<p>Show all file types or focus on the formats you need.</p>
+<img src="assets/screenshots/04-file-type-filters.png" alt="File type filter panel over the visual catalog" width="960">
 
-### Visual catalog
+</details>
 
-Browse thousands of creative files as thumbnails instead of filenames. Filter by extension, sort by size or date, and navigate folder trees at speed.
+### Find files by name, metadata, or content
 
-<div align="center">
-<img src="assets/01-catalog-grid.png" alt="Musomo Visual Search — main catalog grid" width="920" />
-</div>
+Search filenames and paths, use IPTC/XMP metadata to find creative assets, or enable full-text search to look inside supported PDFs, text files, and Office documents.
 
-### Welcome & onboarding
+<img src="assets/screenshots/03-full-text-search.png" alt="Opt-in full-text search settings in the catalog" width="960">
 
-A clear first-run experience walks you through folder selection, privacy, and how Musomo builds your local catalog.
+<details>
+<summary>IPTC/XMP search and the metadata editor</summary>
 
-<div align="center">
-<img src="assets/02-welcome-how-it-works.png" alt="Musomo Visual Search — welcome and how it works" width="920" />
-</div>
+<p>Search embedded metadata such as keywords, titles, and descriptions.</p>
+<img src="assets/screenshots/05-iptc-xmp.png" alt="IPTC and XMP search options" width="960">
 
----
+<p>Review or edit metadata where the file format supports it.</p>
+<img src="assets/screenshots/06-metadata-editor.png" alt="Metadata editor with title, description, and keyword fields" width="960">
 
-## Features
+</details>
 
-### Full-Text Search (opt-in)
+### Organize your archive
 
-Search inside supported documents — PDF, TXT, Office files, and more. Disabled by default for faster first launch; enable it when you need deeper search across your archive.
+Tag files so you can find them again, preview a batch rename before applying it, look for duplicates, or export a catalog or PDF contact sheet.
 
-<div align="center">
-<img src="assets/03-fulltext-search.png" alt="Full-Text Search popover" width="920" />
-</div>
+<details>
+<summary>Tags, batch rename, duplicate detection, and export</summary>
 
-### File type filters
+<h4>Tags</h4>
+<img src="assets/screenshots/10-tags.png" alt="Tag filter in the visual catalog" width="960">
 
-Focus on the formats you care about — JPG, PNG, PDF, PSD, AI, video, and dozens more — with quick presets and custom extension lists.
+<h4>Batch rename</h4>
+<img src="assets/screenshots/07-batch-rename.png" alt="Batch rename dialog with filename preview" width="960">
 
-<div align="center">
-<img src="assets/04-file-type-filter.png" alt="Filter by file type" width="920" />
-</div>
+<h4>Duplicate detection</h4>
+<img src="assets/screenshots/08-duplicate-detection.png" alt="Duplicate detection dialog" width="960">
 
-### IPTC / XMP metadata
+<h4>Catalog export</h4>
+<img src="assets/screenshots/09-catalog-export.png" alt="Catalog export menu with PDF and spreadsheet options" width="960">
 
-Search and inspect embedded metadata — keywords, captions, copyright, creator — without leaving the app.
+</details>
 
-<div align="center">
-<img src="assets/05-iptc-metadata.png" alt="IPTC and XMP metadata popover" width="920" />
-</div>
+## Local by design
 
-### Batch rename
-
-Rename single files or entire selections with live preview, undo support, and safe conflict handling.
-
-<div align="center">
-<img src="assets/06-batch-rename.png" alt="Batch rename modal" width="920" />
-</div>
-
-### PDF contact sheet export
-
-Export a polished contact sheet of your current selection — ideal for client reviews, mood boards, and archive documentation.
-
-<div align="center">
-<img src="assets/07-contact-sheet-pdf.png" alt="PDF contact sheet export" width="920" />
-</div>
-
----
-
-## Why Musomo
-
-| | |
-|---|---|
-| **Visual browsing** | Turn folders into a thumbnail-based catalog for images, PDFs, vectors, and mixed creative files. |
-| **Private by design** | Files stay on your computer. No mandatory cloud upload, no external storage workflow. |
-| **Built for real archives** | Scan large folder trees, filter file types, sort by size/date, export selections, and clean up clutter. |
-| **Professional search** | Filename search, IPTC/XMP metadata search, and opt-in full-text search for supported document formats. |
-| **Power tools** | Duplicate detection, disk cache scanner, batch rename, and multi-language interface (EN, IT, ES, FR, DE). |
-
----
-
-## Privacy
-
-Your files stay on your machine. Musomo works locally and keeps previews, metadata, and indexes on your computer — not on external servers.
-
-| Principle | Details |
-|---|---|
-| **Files stay local** | Musomo works on folders on your machine and does not require cloud upload. |
-| **Local cache only** | Preview cache, metadata cache, and full-text index are stored locally. |
-| **Opt-in indexing** | Full-text indexing starts only when the user explicitly enables it. |
-| **User-controlled cleanup** | Generated cache and previews can be reviewed and cleared when needed. |
-
----
-
-## System requirements
-
-| System | Requirement |
-|---|---|
-| **macOS** | macOS 12+ recommended |
-| **Windows** | Windows 10 or Windows 11 |
-| **Storage** | Enough disk space for previews, cache, and local indexes |
-| **Internet** | Not required for normal use after installation |
-
----
-
-## Technical notes
-
-Musomo Visual Search is a **Tauri 2** desktop application.
-
-| Layer | Description |
-|---|---|
-| **UI** | Single-page web frontend bundled with the app |
-| **Backend** | Rust — file scanning, thumbnail generation, metadata extraction, local indexes |
-| **Full-text index** | Opt-in content index for supported document formats (`PDF`, `TXT`, `RTF`, `CSV`, `HTML`, `XML`, `JSON`, `Markdown`, `SVG`, `DOC`, `DOCX`, `XLS`, `XLSX`, `XLSM`, `PPT`, `PPTX`) |
-| **Platforms** | macOS (Apple Silicon & Intel), Windows |
-| **Offline** | Works without an internet connection after installation |
-
-### Supported file types (preview & catalog)
-
-Common creative formats including JPG, PNG, WEBP, SVG, PDF, AI, EPS, PSD, TIFF, MP4, MOV, and Office documents. Preview availability may vary by operating system and installed system services.
-
-### Build from source
-
-```bash
-npm install
-npm run tauri dev
-npm run tauri build
-```
-
-Requires Node.js, Rust, and platform-specific Tauri dependencies.
-
----
+Musomo Visual Search does not upload your files. Previews and indexes stay on your machine, and full-text indexing is opt-in. If an iCloud file is online-only, request its download before previewing it. Preview support can vary by format and operating system.
 
 ## Learn more
 
-Product website: **[visual.musomo.net](https://visual.musomo.net/)**
-
----
-
-<div align="center">
-
-**Musomo Visual Search**
-
-Fast. Private. Visual.
-
-Built for real-world creative archives on desktop.
-
-</div>
-
----
-
-<details>
-<summary><strong>Repository setup (for maintainers)</strong></summary>
-
-### Suggested GitHub repository name
-
-- `musomo-visual-search`
-
-### GitHub tagline
-
-`Visual file browser for creative archives on macOS and Windows.`
-
-### Short description
-
-`Musomo Visual Search is a local-first desktop app for browsing creative folders visually with thumbnails, search, filters, metadata, and opt-in full-text search.`
-
-### Website field
-
-`https://visual.musomo.net`
-
-### Suggested topics
-
-`tauri`, `desktop-app`, `macos`, `windows`, `file-browser`, `asset-management`, `creative-tools`, `image-browser`, `local-first`, `visual-search`, `metadata`, `full-text-search`
-
-### Publishing checklist
-
-1. Copy this `README.md` and the `assets/` folder into the root of your public repository.
-2. Update the download links above when publishing a new version.
-3. Confirm screenshots render correctly on GitHub.
-4. Add a `LICENSE` file if you plan to publish source code.
-5. Upload a social preview image (1280×640) — logo + catalog screenshot works well.
-
-</details>
+Visit the [Musomo Visual Search website](https://visual.musomo.net/) or read the [release notes](https://github.com/musomo-design/musomo-visual-search-releases/releases). This public repository hosts installers and release notes; it does not contain the app’s source code.
