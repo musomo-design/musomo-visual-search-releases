@@ -11,7 +11,7 @@
 
 A local-first visual file browser for macOS and Windows. Browse the folders and drives you already use, spot files by their thumbnails, and search filenames, metadata, or the text inside supported documents.
 
-[Download](#download) · [See the app](#see-the-app) · [Product website](https://visual.musomo.net/)
+[Download](#download) · [Video tutorials](#video-tutorials) · [See the app](#see-the-app) · [Product website](https://visual.musomo.net/)
 
 </div>
 
@@ -24,6 +24,78 @@ A local-first visual file browser for macOS and Windows. Browse the folders and 
 - **Windows x64:** [Download EXE](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows-Setup.exe) or [download MSI](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows.msi)
 
 The macOS installers are signed and notarized. The Windows installers are not code-signed, so Windows may show a warning.
+
+## Video tutorials
+
+Watch eleven short, practical tutorials recorded in the current Visual Search interface.
+
+[**Watch the complete playlist on YouTube**](https://www.youtube.com/playlist?list=PLMuhm_xkTn2A) · [Illustrated guide](#see-the-app)
+
+### 01. Find creative files by name, format & metadata
+
+Find the right file with filename, file-type filters and IPTC/XMP metadata.
+
+[<img src="https://i.ytimg.com/vi/wUBDY8LmCIk/maxresdefault.jpg" alt="Watch tutorial 01: Find creative files by name, format &amp; metadata" width="960">](https://www.youtube.com/watch?v=wUBDY8LmCIk&list=PLMuhm_xkTn2A&index=1)
+
+### 02. Browse a visual creative archive
+
+Explore folders, thumbnails and detailed previews.
+
+[<img src="https://i.ytimg.com/vi/jAwtGb62Aco/maxresdefault.jpg" alt="Watch tutorial 02: Browse a visual creative archive" width="960">](https://www.youtube.com/watch?v=jAwtGb62Aco&list=PLMuhm_xkTn2A&index=2)
+
+### 03. Edit IPTC and XMP metadata
+
+Update titles, descriptions, keywords and rights information.
+
+[<img src="https://i.ytimg.com/vi/haSC-VGz9t4/maxresdefault.jpg" alt="Watch tutorial 03: Edit IPTC and XMP metadata" width="960">](https://www.youtube.com/watch?v=haSC-VGz9t4&list=PLMuhm_xkTn2A&index=3)
+
+### 04. Organize creative files with tags
+
+Tag related assets and retrieve them with a filter.
+
+[<img src="https://i.ytimg.com/vi/OYnu_9d-M7I/maxresdefault.jpg" alt="Watch tutorial 04: Organize creative files with tags" width="960">](https://www.youtube.com/watch?v=OYnu_9d-M7I&list=PLMuhm_xkTn2A&index=4)
+
+### 05. Batch rename creative files
+
+Preview and apply consistent filenames to multiple files.
+
+[<img src="https://i.ytimg.com/vi/FK_3wlq94hg/maxresdefault.jpg" alt="Watch tutorial 05: Batch rename creative files" width="960">](https://www.youtube.com/watch?v=FK_3wlq94hg&list=PLMuhm_xkTn2A&index=5)
+
+### 06. Find duplicate files and review copies
+
+Identify exact copies and review them before deciding what to keep.
+
+[<img src="https://i.ytimg.com/vi/cr71HaR7lYQ/maxresdefault.jpg" alt="Watch tutorial 06: Find duplicate files and review copies" width="960">](https://www.youtube.com/watch?v=cr71HaR7lYQ&list=PLMuhm_xkTn2A&index=6)
+
+### 07. Export a PDF visual catalogue
+
+Create a PDF contact sheet with image previews and file details.
+
+[<img src="https://i.ytimg.com/vi/YpOW6EhR2_g/maxresdefault.jpg" alt="Watch tutorial 07: Export a PDF visual catalogue" width="960">](https://www.youtube.com/watch?v=YpOW6EhR2_g&list=PLMuhm_xkTn2A&index=7)
+
+### 08. Search inside PDF documents
+
+Find files by the words inside supported documents.
+
+[<img src="https://i.ytimg.com/vi/lOvwQCPkKT8/maxresdefault.jpg" alt="Watch tutorial 08: Search inside PDF documents" width="960">](https://www.youtube.com/watch?v=lOvwQCPkKT8&list=PLMuhm_xkTn2A&index=8)
+
+### 09. Open a folder or drive and build a catalogue
+
+Choose a local folder or drive and build its visual catalogue.
+
+[<img src="https://i.ytimg.com/vi/Xv0Xo24rPTw/maxresdefault.jpg" alt="Watch tutorial 09: Open a folder or drive and build a catalogue" width="960">](https://www.youtube.com/watch?v=Xv0Xo24rPTw&list=PLMuhm_xkTn2A&index=9)
+
+### 10. Sort creative files by size and inspect details
+
+Compare files by size and inspect their properties.
+
+[<img src="https://i.ytimg.com/vi/sPCZP4_lrbk/maxresdefault.jpg" alt="Watch tutorial 10: Sort creative files by size and inspect details" width="960">](https://www.youtube.com/watch?v=sPCZP4_lrbk&list=PLMuhm_xkTn2A&index=10)
+
+### 11. Export creative files to Excel with images
+
+Build an XLSX workbook with embedded thumbnails and file metadata.
+
+[<img src="https://i.ytimg.com/vi/oir2W8VT7dQ/maxresdefault.jpg" alt="Watch tutorial 11: Export creative files to Excel with images" width="960">](https://www.youtube.com/watch?v=oir2W8VT7dQ&list=PLMuhm_xkTn2A&index=11)
 
 ## See the app
 
