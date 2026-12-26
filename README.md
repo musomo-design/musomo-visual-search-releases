@@ -17,11 +17,11 @@ A local-first visual file browser for macOS and Windows. Browse the folders and 
 
 ## Download
 
-**Current release: [v2.0.4](https://github.com/musomo-design/musomo-visual-search-releases/releases/tag/v2.0.4)**
+**Current release: [v2.0.5](https://github.com/musomo-design/musomo-visual-search-releases/releases/tag/v2.0.5)**
 
-- **macOS Apple Silicon:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Apple-Silicon.dmg)
-- **macOS Intel:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-macOS-Intel.dmg)
-- **Windows x64:** [Download EXE](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows-Setup.exe) or [download MSI](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.4/Musomo-Visual-Search-v2.0.4-Windows.msi)
+- **macOS Apple Silicon:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.5/Musomo-Visual-Search-v2.0.5-macOS-Apple-Silicon.dmg)
+- **macOS Intel:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.5/Musomo-Visual-Search-v2.0.5-macOS-Intel.dmg)
+- **Windows x64:** [Download EXE](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.5/Musomo-Visual-Search-v2.0.5-Windows-Setup.exe) or [download MSI](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.5/Musomo-Visual-Search-v2.0.5-Windows.msi)
 
 The macOS installers are signed and notarized. The Windows installers are not code-signed, so Windows may show a warning.
 
