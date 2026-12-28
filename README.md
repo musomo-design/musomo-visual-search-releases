@@ -17,13 +17,22 @@ A local-first visual file browser for macOS and Windows. Browse the folders and 
 
 ## Download
 
-**Current release: [v2.0.5](https://github.com/musomo-design/musomo-visual-search-releases/releases/tag/v2.0.5)**
+**Current release: [v2.1.1](https://github.com/musomo-design/musomo-visual-search-releases/releases/tag/v2.1.1)**
 
-- **macOS Apple Silicon:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.5/Musomo-Visual-Search-v2.0.5-macOS-Apple-Silicon.dmg)
-- **macOS Intel:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.5/Musomo-Visual-Search-v2.0.5-macOS-Intel.dmg)
-- **Windows x64:** [Download EXE](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.5/Musomo-Visual-Search-v2.0.5-Windows-Setup.exe) or [download MSI](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.0.5/Musomo-Visual-Search-v2.0.5-Windows.msi)
+- **macOS Apple Silicon:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.1/Musomo-Visual-Search-v2.1.1-macOS-Apple-Silicon.dmg)
+- **macOS Intel:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.1/Musomo-Visual-Search-v2.1.1-macOS-Intel.dmg)
+- **Windows x64:** [Download EXE](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.1/Musomo-Visual-Search-v2.1.1-Windows-Setup.exe) or [download MSI](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.1/Musomo-Visual-Search-v2.1.1-Windows.msi)
 
-The macOS installers are signed and notarized. The Windows installers are not code-signed, so Windows may show a warning.
+Free to use, with optional donations. Requires macOS 14+ (Apple Silicon or Intel) or Windows 10/11 x64. The macOS installers are signed and notarized. The Windows installers are not code-signed, so Windows may show a warning. [Previous versions](https://github.com/musomo-design/musomo-visual-search-releases/releases) remain available.
+
+## What’s new in 2.1.1
+
+- Immediate catalog browsing at a sensible 33% zoom; regular search works without waiting for optional smart indexing.
+- Local, guided connection to compatible desktop AI assistants via MCP, with archive-specific revocable access. ChatGPT Desktop requires installing the locally registered Musomo plugin; Claude Desktop uses the local extension bundle.
+- Optional semantic search (Apple Silicon and Windows) and OCR for scanned files; image similarity on compatible Macs. Intel Macs do not support the semantic model; Windows visual similarity is not bundled.
+- Separate opt-in file actions: preview supported files, open an original in its local default app, and prepare the exact original for attachment when requested. Actual attachment delivery and inline cards depend on the connected host.
+
+AI integration is experimental and not a public ChatGPT directory listing or direct mobile connector. The catalog, file organization and exports work independently of AI.
 
 ## Video tutorials
 
@@ -161,7 +170,7 @@ Create a PDF contact sheet or export your catalog to a spreadsheet.
 
 ## Local by design
 
-Musomo Visual Search does not upload your files. Previews and indexes stay on your machine, and full-text indexing is opt-in. If an iCloud file is online-only, request its download before previewing it. Preview support can vary by format and operating system.
+Cataloging, previews and indexing run on your machine; there is no Musomo-hosted cloud service. If you connect a compatible AI assistant, only authorized search results and explicitly requested files may be shared with that assistant. Full-text indexing is opt-in. If an iCloud file is online-only, request its download before previewing it. Preview support can vary by format and operating system.
 
 ## Learn more
 
