@@ -17,15 +17,17 @@ A local-first visual file browser for macOS and Windows. Browse the folders and 
 
 ## Download
 
-**Current release: [v2.1.1](https://github.com/musomo-design/musomo-visual-search-releases/releases/tag/v2.1.1)**
+**Current release: [v2.1.2](https://github.com/musomo-design/musomo-visual-search-releases/releases/tag/v2.1.2)**
 
-- **macOS Apple Silicon:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.1/Musomo-Visual-Search-v2.1.1-macOS-Apple-Silicon.dmg)
-- **macOS Intel:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.1/Musomo-Visual-Search-v2.1.1-macOS-Intel.dmg)
-- **Windows x64:** [Download EXE](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.1/Musomo-Visual-Search-v2.1.1-Windows-Setup.exe) or [download MSI](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.1/Musomo-Visual-Search-v2.1.1-Windows.msi)
+- **macOS Apple Silicon:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.2/Musomo-Visual-Search-v2.1.2-macOS-Apple-Silicon.dmg)
+- **macOS Intel:** [Download DMG](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.2/Musomo-Visual-Search-v2.1.2-macOS-Intel.dmg)
+- **Windows x64:** [Download EXE](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.2/Musomo-Visual-Search-v2.1.2-Windows-Setup.exe) or [download MSI](https://github.com/musomo-design/musomo-visual-search-releases/releases/download/v2.1.2/Musomo-Visual-Search-v2.1.2-Windows.msi)
 
 Free to use, with optional donations. Requires macOS 14+ (Apple Silicon or Intel) or Windows 10/11 x64. The macOS installers are signed and notarized. The Windows installers are not code-signed, so Windows may show a warning. [Previous versions](https://github.com/musomo-design/musomo-visual-search-releases/releases) remain available.
 
-## What’s new in 2.1.1
+## What’s new in 2.1.2
+
+- Fixed the Smart search sidebar button and Change search action, retaining the current query and mode. No changes to archive permissions or indexing.
 
 - Immediate catalog browsing at a sensible 33% zoom; regular search works without waiting for optional smart indexing.
 - Local, guided connection to compatible desktop AI assistants via MCP, with archive-specific revocable access. ChatGPT Desktop requires installing the locally registered Musomo plugin; Claude Desktop uses the local extension bundle.
